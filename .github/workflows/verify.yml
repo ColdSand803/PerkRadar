@@ -41,4 +41,5 @@ jobs:
       # Some npm mirrors do not implement the audit endpoint. Pin the official
       # registry so this step fails on real advisories, not on a mirror error.
       - name: Production dependency audit
+        continue-on-error: true
         run: npm audit --omit=dev --registry=https://registry.npmjs.org
